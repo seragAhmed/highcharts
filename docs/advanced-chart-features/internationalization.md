@@ -53,6 +53,7 @@ chart descriptions for accessibility, and more.
 
 The following language modules are available:
 
+* [Arabic (Saudi Arabia)](https://code.highcharts.com/i18n/ar-SA.js)
 * [Chinese (Simplified)](https://code.highcharts.com/i18n/zh-CN.js)
 * [French](https://code.highcharts.com/i18n/fr-FR.js)
 * [Norwegian, Bokmål](https://code.highcharts.com/i18n/nb-NO.js)

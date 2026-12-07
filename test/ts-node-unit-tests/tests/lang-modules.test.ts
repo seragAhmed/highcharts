@@ -3,6 +3,7 @@ import { strictEqual } from 'node:assert';
 import { describe, it, afterEach, before } from 'node:test';
 
 const locales = [
+    'ar-SA',
     'zh-CN'
 ];
 
